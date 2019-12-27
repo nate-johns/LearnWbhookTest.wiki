@@ -1,0 +1,1 @@
+# Page testing Webhook for Azure.
